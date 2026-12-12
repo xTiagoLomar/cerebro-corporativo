@@ -1,0 +1,9 @@
+{
+  "name": "segundo-cerebro",
+  "version": "0.1.0",
+  "description": "Segundo cérebro corporativo com Obsidian: organiza projetos, monta apresentações a partir do que já foi discutido e aprende com cada entrega, economizando tokens.",
+  "author": {
+    "name": "xTiagoLomar"
+  },
+  "keywords": ["obsidian", "segundo-cerebro", "apresentacoes", "projetos", "pptx"]
+}

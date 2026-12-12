@@ -1,0 +1,17 @@
+{
+  "name": "cerebro-corporativo",
+  "owner": {
+    "name": "xTiagoLomar"
+  },
+  "metadata": {
+    "description": "Plugin Segundo Cérebro corporativo para Claude Code + Obsidian"
+  },
+  "plugins": [
+    {
+      "name": "segundo-cerebro",
+      "source": "./plugins/segundo-cerebro",
+      "description": "Segundo cérebro corporativo com Obsidian: organiza projetos, monta apresentações a partir do que já foi discutido e aprende com cada entrega, economizando tokens.",
+      "version": "0.1.0"
+    }
+  ]
+}

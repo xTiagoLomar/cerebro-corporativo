@@ -1,0 +1,27 @@
+# Tema visual das apresentações. Lido pelo gerador de PPTX (não pelo Claude).
+# Para usar o modelo oficial da empresa: coloque o .pptx/.potx nesta pasta e peça
+# "use este modelo de apresentação". O tema será regerado a partir dele.
+modelo: ""
+cores:
+  primaria: "#1F3864"
+  destaque: "#F2A900"
+  texto: "#222222"
+  fundo: "#FFFFFF"
+  suave: "#E7E6E6"
+fontes:
+  titulo: "Calibri"
+  corpo: "Calibri"
+graficos:
+  paleta: ["#1F3864", "#F2A900", "#7A869A", "#4F81BD", "#9BBB59", "#C0504D"]
+regras:
+  max_bullets: 5
+  max_caracteres_titulo: 80
+  mostrar_id_no_slide: false
+# Nome exato do layout do modelo para cada layout do segundo cérebro (vazio = automático)
+layouts:
+  capa: ""
+  secao: ""
+  bullets: ""
+  dois-colunas: ""
+  titulo-apenas: ""
+  branco: ""
