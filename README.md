@@ -55,3 +55,7 @@ plugins/segundo-cerebro/
 ## Para quem mantém o plugin
 
 Ao publicar uma nova versão, aumente `version` em `plugins/segundo-cerebro/.claude-plugin/plugin.json` e em `.claude-plugin/marketplace.json`.
+
+## Licença
+
+[MIT](LICENSE): livre para usar, modificar e distribuir, mantendo o aviso de copyright.

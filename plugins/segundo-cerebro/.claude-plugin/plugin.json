@@ -5,5 +5,8 @@
   "author": {
     "name": "xTiagoLomar"
   },
+  "license": "MIT",
+  "homepage": "https://github.com/xTiagoLomar/cerebro-corporativo",
+  "repository": "https://github.com/xTiagoLomar/cerebro-corporativo",
   "keywords": ["obsidian", "segundo-cerebro", "apresentacoes", "projetos", "pptx"]
 }
